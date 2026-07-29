@@ -1,0 +1,6 @@
+{
+  "name": "CodeWithSajid",
+  "description": "World-class coding academy with learning roadmaps, course categories, student dashboard, interactive AI tools, in-browser coding challenges, engineering blog, and free resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
